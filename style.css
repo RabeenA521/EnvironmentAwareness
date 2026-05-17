@@ -1,0 +1,340 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #0a0a0a;
+    color: #e0e0e0;
+    line-height: 1.6;
+}
+
+/* NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #111;
+    border-bottom: 1px solid #2d6a4f;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #52b788;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+}
+
+nav ul a {
+    text-decoration: none;
+    color: #b7e4c7;
+    font-size: 1rem;
+    transition: color 0.3s;
+}
+
+nav ul a:hover, nav ul a.active {
+    color: #52b788;
+    border-bottom: 2px solid #52b788;
+}
+
+/* HERO */
+.hero {
+    height: 90vh;
+    background: linear-gradient(135deg, #0a2e1a, #1b4332, #0a2e1a);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 2rem;
+}
+
+.hero-content h1 {
+    font-size: 3.5rem;
+    color: #52b788;
+    margin-bottom: 1rem;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #b7e4c7;
+    margin-bottom: 2rem;
+    max-width: 600px;
+}
+
+.btn {
+    background-color: #52b788;
+    color: #000;
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1rem;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background-color: #74c69d;
+}
+
+/* PAGE HERO */
+.page-hero {
+    background: linear-gradient(135deg, #0a2e1a, #1b4332);
+    text-align: center;
+    padding: 4rem 2rem;
+}
+
+.page-hero h1 {
+    font-size: 2.5rem;
+    color: #52b788;
+    margin-bottom: 1rem;
+}
+
+.page-hero p {
+    color: #b7e4c7;
+    font-size: 1.1rem;
+}
+
+/* CARDS */
+.cards {
+    padding: 4rem 2rem;
+    text-align: center;
+    background-color: #111;
+}
+
+.cards h2 {
+    font-size: 2rem;
+    color: #52b788;
+    margin-bottom: 2rem;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.card {
+    background-color: #1a1a1a;
+    border: 1px solid #2d6a4f;
+    border-radius: 10px;
+    padding: 2rem;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card span {
+    font-size: 3rem;
+}
+
+.card h3 {
+    color: #52b788;
+    margin: 1rem 0 0.5rem;
+}
+
+/* STATS */
+.stats {
+    padding: 4rem 2rem;
+    text-align: center;
+    background-color: #0d1f16;
+}
+
+.stats h2 {
+    font-size: 2rem;
+    color: #52b788;
+    margin-bottom: 2rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.stat {
+    background-color: #1a1a1a;
+    border: 1px solid #2d6a4f;
+    border-radius: 10px;
+    padding: 2rem;
+}
+
+.stat h2 {
+    color: #52b788;
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* ISSUES */
+.issues {
+    padding: 4rem 2rem;
+    max-width: 900px;
+    margin: auto;
+}
+
+.issue-card {
+    display: flex;
+    gap: 2rem;
+    background-color: #1a1a1a;
+    border: 1px solid #2d6a4f;
+    border-radius: 10px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    transition: transform 0.3s;
+}
+
+.issue-card:hover {
+    transform: translateX(5px);
+}
+
+.issue-icon {
+    font-size: 3rem;
+}
+
+.issue-content h2 {
+    color: #52b788;
+    margin-bottom: 0.5rem;
+}
+
+.impact-bar {
+    margin-top: 1rem;
+}
+
+.impact-bar span {
+    font-size: 0.9rem;
+    color: #b7e4c7;
+}
+
+.bar {
+    background-color: #333;
+    border-radius: 10px;
+    height: 8px;
+    margin-top: 0.3rem;
+}
+
+.fill {
+    background-color: #52b788;
+    height: 100%;
+    border-radius: 10px;
+}
+
+/* ACTIONS */
+.actions {
+    padding: 4rem 2rem;
+    text-align: center;
+    background-color: #111;
+}
+
+.actions h2 {
+    font-size: 2rem;
+    color: #52b788;
+    margin-bottom: 2rem;
+}
+
+.action-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.action-card {
+    background-color: #1a1a1a;
+    border: 1px solid #2d6a4f;
+    border-radius: 10px;
+    padding: 2rem;
+    transition: transform 0.3s;
+}
+
+.action-card:hover {
+    transform: translateY(-5px);
+}
+
+.action-card span {
+    font-size: 3rem;
+}
+
+.action-card h3 {
+    color: #52b788;
+    margin: 1rem 0 0.5rem;
+}
+
+/* PLEDGE */
+.pledge {
+    padding: 4rem 2rem;
+    text-align: center;
+    background-color: #0d1f16;
+}
+
+.pledge h2 {
+    font-size: 2rem;
+    color: #52b788;
+    margin-bottom: 1rem;
+}
+
+.pledge-form {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.pledge-form input {
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    border: 1px solid #52b788;
+    background-color: #1a1a1a;
+    color: #fff;
+    font-size: 1rem;
+    width: 300px;
+}
+
+.pledge-form button {
+    padding: 0.8rem 2rem;
+    border-radius: 30px;
+    border: none;
+    background-color: #52b788;
+    color: #000;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.pledge-form button:hover {
+    background-color: #74c69d;
+}
+
+#pledge-message {
+    margin-top: 1.5rem;
+    font-size: 1.2rem;
+    color: #52b788;
+}
+
+/* FOOTER */
+footer {
+    background-color: #111;
+    border-top: 1px solid #2d6a4f;
+    text-align: center;
+    padding: 2rem;
+    color: #b7e4c7;
+}
+
